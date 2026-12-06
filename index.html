@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tri Ân Thầy Tuấn Tử Tế Từ Tâm — 6 Trang Lộc Biết Ơn</title>
+  <meta name="description" content="Website quà tặng tri ân Thầy Tuấn Tử Tế Từ Tâm — Người dẫn đường cộng đồng Kiến Tạo Cuộc Sống AI. Kính tặng từ trái tim biết ơn của học viên Lê Luyên." />
+  <meta property="og:title" content="Tri Ân Thầy Tuấn Tử Tế Từ Tâm — 6 Trang Lộc Biết Ơn" />
+  <meta property="og:description" content="Lời biết ơn sâu sắc gửi đến người Thầy đã trao truyền tư duy Lãnh đạo Tỉnh thức, triết lý Thân – Tâm – Trí – Sự Tử Tế và AI Chiều sâu." />
+  <meta property="og:image" content="assets/images/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Audio nền: Nothing's Gonna Change My Love for You (chỉ phát file nội bộ trong assets/audio/) -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="assets/audio/nothings-gonna-change-my-love-for-you.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Thanh đầu trang mờ nhẹ trên Mobile để nút nhạc góc trên phải không đè chữ -->
+  <div class="mobile-top-bar" aria-hidden="true">
+    <span class="mobile-brand">Tri Ân Thầy Tuấn</span>
+  </div>
+
+  <!-- Nút điều khiển nhạc cố định góc trên bên phải -->
+  <button id="audio-toggle" class="audio-pill" type="button" aria-label="Bật hoặc tắt nhạc nền" aria-pressed="false">
+    <span class="audio-waves" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </span>
+    <span class="audio-label">Bật nhạc</span>
+  </button>
+
+  <!-- Thanh điều hướng 6 Trang Lộc -->
+  <nav class="loc-nav" aria-label="Điều hướng 6 Trang Lộc">
+    <a href="#loc-1" class="loc-dot active" data-loc="1" aria-label="Trang Lộc 1: Khai mở"><span>1 · Khai mở</span></a>
+    <a href="#loc-2" class="loc-dot" data-loc="2" aria-label="Trang Lộc 2: Bản sắc & Ikigai"><span>2 · Bản sắc</span></a>
+    <a href="#loc-3" class="loc-dot" data-loc="3" aria-label="Trang Lộc 3: Tri thức & Thực hành"><span>3 · Tri thức</span></a>
+    <a href="#loc-4" class="loc-dot" data-loc="4" aria-label="Trang Lộc 4: Dấu ấn đời thường"><span>4 · Ký ức</span></a>
+    <a href="#loc-5" class="loc-dot" data-loc="5" aria-label="Trang Lộc 5: Thanh tẩy tâm trí"><span>5 · Thanh tẩy</span></a>
+    <a href="#loc-6" class="loc-dot" data-loc="6" aria-label="Trang Lộc 6: Lời biết ơn"><span>6 · Tri ân</span></a>
+  </nav>
+
+  <!-- Thanh tiến trình 6 Trang Lộc trên Mobile -->
+  <div class="mobile-loc-bar" aria-label="Chỉ mục trang hiện tại">
+    <span id="mobile-loc-badge">Lộc 1/6</span>
+    <div class="mobile-loc-links">
+      <a href="#loc-1" class="active">1</a>
+      <a href="#loc-2">2</a>
+      <a href="#loc-3">3</a>
+      <a href="#loc-4">4</a>
+      <a href="#loc-5">5</a>
+      <a href="#loc-6">6</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================================================================
+         TRANG LỘC 1 — KHAI MỞ & CHÂN DUNG TRI ÂN
+    ================================================================ -->
+    <section id="loc-1" class="loc-section loc-hero" data-loc="1">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge reveal">
+          <span class="lotus-mark" aria-hidden="true">✦</span>
+          Trang Lộc 01 · Cộng Đồng Kiến Tạo Cuộc Sống AI
+        </div>
+
+        <div class="portrait-frame reveal">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <img
+            src="assets/images/avatar.jpg"
+            alt="Chân dung Thầy Tuấn Tử Tế Từ Tâm"
+            class="portrait-img"
+            width="420"
+            height="420"
+          />
+          <span class="portrait-seal">Tuấn Tử Tế</span>
+        </div>
+
+        <h1 class="hero-title reveal">Tri Ân Thầy Tuấn Tử Tế Từ Tâm</h1>
+        <p class="hero-subtitle reveal">
+          Người dẫn đường cộng đồng <strong>Kiến Tạo Cuộc Sống AI</strong>
+        </p>
+
+        <p class="hero-dedication reveal">
+          Kính gửi người Thầy đã thắp sáng tư duy <em>Lãnh đạo Tỉnh thức</em>, gieo mầm triết lý
+          <strong>Thân – Tâm – Trí – Sự Tử Tế</strong> và trao truyền nghệ thuật ứng dụng
+          <strong>AI Chiều sâu</strong> bằng một trái tim ấm áp, bao dung.
+        </p>
+
+        <div class="hero-actions reveal">
+          <button id="open-gift-btn" class="btn btn-gold" type="button">
+            <span>Mở Quà &amp; Bật Nhạc</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <circle cx="18" cy="16" r="3"></circle>
+            </svg>
+          </button>
+          <a href="#loc-3-library" class="btn btn-outline-light">Xem Bài Học 02 &amp; Sổ Tay Thực Hành</a>
+        </div>
+
+        <p class="audio-hint reveal">
+          Nhạc nền gợi ý: <em>Nothing's Gonna Change My Love for You</em> (chạm nút trên hoặc chạm bất kỳ đâu để lắng nghe)
+        </p>
+      </div>
+      <a href="#loc-2" class="scroll-cue" aria-label="Cuộn xuống Trang Lộc 2">
+        <span>Mở tiếp Trang Lộc 2</span>
+        <span class="cue-arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- ================================================================
+         TRANG LỘC 2 — BẢN SẮC NGƯỜI THẦY & LẼ SỐNG IKIGAI
+    ================================================================ -->
+    <section id="loc-2" class="loc-section loc-identity" data-loc="2">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="loc-tag">Trang Lộc 02 · Bản Sắc &amp; Lẽ Sống</span>
+          <h2>Chân Dung Người Thầy &amp; Trục Lẽ Sống Ikigai</h2>
+          <p class="section-lead">
+            Từ những bước chạy bền bỉ lúc 5 giờ sáng bên bờ biển Nha Trang đến ngọn lửa tri thức truyền trao cho hàng nghìn học viên.
+          </p>
+        </header>
+
+        <div class="identity-grid">
+          <div class="identity-photo-card reveal">
+            <img
+              src="assets/images/cover.jpg"
+              alt="Gia đình hạnh phúc của Thầy Tuấn Tử Tế Từ Tâm"
+              loading="lazy"
+            />
+            <div class="photo-caption-box">
+              <span class="caption-date">Gia đình &amp; Lời chúc đầu năm · Facebook TuanGTO</span>
+              <p>
+                “Gia đình Tuấn biết ơn &amp; chuyển những lời chúc tốt đẹp thành hiện thực! Năm mới chúc mừng Gia đình chúng ta luôn vui trẻ, khỏe, hạnh phúc, thành công &amp; thật nhiều giá trị trao đi.”
+              </p>
+            </div>
+          </div>
+
+          <div class="identity-bio-card reveal">
+            <h3>Tuan Anh Nguyen <span class="alias">(Tuấn Tử Tế)</span></h3>
+            <ul class="bio-timeline">
+              <li>
+                <strong>Người Dẫn Đường Cộng Đồng:</strong> Sáng lập &amp; đồng hành cùng cộng đồng <em>Kiến Tạo Cuộc Sống AI</em> — giúp học viên mọi lứa tuổi làm chủ công nghệ trong tâm thế an nhiên.
+              </li>
+              <li>
+                <strong>Vai Trò Lãnh Đạo &amp; Kết Nối:</strong> Chủ tịch HĐQT <em>GTO Media Nha Trang</em>; Phó Chủ tịch Hội Doanh Nhân Trẻ Khánh Hòa (từ 2017 – nay), đồng hành xây dựng thương hiệu và kết nối giá trị cộng đồng.
+              </li>
+              <li>
+                <strong>Nền Tảng Học Thuật Sâu Rộng:</strong> Cựu sinh viên Trường ĐH Khoa học Xã hội &amp; Nhân văn – ĐHQG Hà Nội; nguyên nghiên cứu viên Học viện Chính trị – Hành chính Quốc gia Hồ Chí Minh; cựu học sinh THPT Nguyễn Thị Minh Khai – Hà Nội.
+              </li>
+              <li>
+                <strong>Kỷ Luật Thân – Tâm – Trí:</strong> 9 lần chinh phục cự ly Full Marathon 42km, giải Trail leo núi, bơi vượt biển từ bờ Phạm Văn Đồng ra Đảo Hòn Rùa và thực hành sống tỉnh thức mỗi sớm mai.
+              </li>
+            </ul>
+
+            <blockquote class="teacher-quote-inline">
+              “Cái gì nhiều hình thức thì ít giá trị. Thấu hiểu rằng Người giàu có nhất không phải có nhiều nhất mà là người cần ít nhất!”
+              <footer>— Trích chia sẻ sau 14 ngày trải nghiệm thanh lọc thân tâm của Thầy Tuấn</footer>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-num">01</span>
+            <h4>“Khác Biệt Hay Là Chết”</h4>
+            <p>
+              Không chạy theo số đông hời hợt. Thầy luôn nhắc học viên định vị bản sắc riêng, dám bước ra khỏi vùng an toàn để tạo ra giá trị thật không thể thay thế.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">02</span>
+            <h4>Trục Lẽ Sống Ikigai</h4>
+            <p>
+              Hòa quyện 4 vòng tròn: <em>Điều bạn yêu · Điều bạn giỏi · Điều thế giới cần · Giá trị phụng sự</em>, biến công nghệ AI thành cánh tay nối dài của tâm thiện lành.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">03</span>
+            <h4>Tâm Thế “Cư Trần Lạc Đạo”</h4>
+            <p>
+              Sống giữa đời thường bận rộn nhưng giữ được sự điềm tĩnh, tự chủ và niềm vui an lạc từ bên trong — gieo hạt tử tế vào từng công việc nhỏ nhất.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG LỘC 3 — NGỌN HẢI ĐĂNG TRI THỨC & 2 TÀI LIỆU THỰC CHIẾN
+    ================================================================ -->
+    <section id="loc-3" class="loc-section loc-lighthouse" data-loc="3">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="loc-tag">Trang Lộc 03 · Ngọn Hải Đăng Tri Thức</span>
+          <h2>Thân – Tâm – Trí &amp; Kiến Trúc AI Chiều Sâu</h2>
+          <p class="section-lead">
+            Ba bài học nền tảng làm thay đổi tư duy sống và trọn bộ Bài Học 02 + Sổ Tay Thực Hành 02 được lưu giữ ngay trong trang quà tặng này.
+          </p>
+        </header>
+
+        <!-- 3 dấu ấn bài học lớn tương tác -->
+        <div class="lessons-cards">
+          <article class="lesson-card is-open reveal">
+            <button class="lesson-trigger" type="button" aria-expanded="true">
+              <div class="lesson-head">
+                <span class="lesson-badge">Dấu ấn 01</span>
+                <h3>Kiến Trúc AI Chiều Sâu: Mô Hình “Tổng Chỉ Huy – Đội Ngũ Thực Thi”</h3>
+              </div>
+              <span class="lesson-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="lesson-body">
+              <p>
+                Thầy giúp học viên thoát khỏi tâm lý sợ công nghệ bằng tư duy của người <strong>Tổng chỉ huy</strong>:
+                con người giữ vai trò định hướng tầm nhìn, bối cảnh và giá trị nhân bản; còn hệ thống AI Agent đảm nhận việc nghiên cứu, thực thi, dọn dẹp và đóng gói sản phẩm từ A đến Z để người học thong dong làm chủ cuộc sống.
+              </p>
+            </div>
+          </article>
+
+          <article class="lesson-card reveal">
+            <button class="lesson-trigger" type="button" aria-expanded="false">
+              <div class="lesson-head">
+                <span class="lesson-badge">Dấu ấn 02</span>
+                <h3>Quy Tắc Bàn Tay Vàng — 5 Tầng Năng Lượng Chuyển Hóa Nghịch Cảnh</h3>
+              </div>
+              <span class="lesson-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="lesson-body">
+              <p>Hành trình trưởng thành của nội tâm đi qua 5 nấc thang tỉnh thức:</p>
+              <div class="five-fingers">
+                <span><strong>1. Từ chối</strong> (Phản kháng thực tại)</span>
+                <span>→ <strong>2. Chấp nhận</strong> (Dừng phán xét)</span>
+                <span>→ <strong>3. Thích ứng</strong> (Linh hoạt chuyển mình)</span>
+                <span>→ <strong>4. Phát triển &amp; Thấu cảm</strong> (Lớn lên và thương người)</span>
+                <span>→ <strong>5. Chủ động sống hạnh phúc</strong> (An trú &amp; kiến tạo)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="lesson-card reveal">
+            <button class="lesson-trigger" type="button" aria-expanded="false">
+              <div class="lesson-head">
+                <span class="lesson-badge">Dấu ấn 03</span>
+                <h3>Triết Lý “Không Bùn Không Sen” &amp; Lãi Kép Của Lòng Tốt</h3>
+              </div>
+              <span class="lesson-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="lesson-body">
+              <p>
+                Mỗi thử thách, vấp váp hay rào cản tuổi tác đều là lớp bùn màu mỡ nuôi dưỡng đóa sen trí tuệ.
+                Khi mỗi ngày ta bền bỉ gieo một hành động tử tế nhỏ, phép màu của <em>lãi kép</em> sẽ biến những trải nghiệm đời thường thành di sản yêu thương lan tỏa khắp cộng đồng.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2 TÀI LIỆU LÝ THUYẾT & THỰC HÀNH CHỊ LÊ LUYÊN THÊM VÀO WEB -->
+        <div id="loc-3-library" class="theory-library reveal">
+          <div class="library-header">
+            <span class="library-kicker">Kho Tri Thức Thực Chiến Được Lưu Giữ Trọn Vẹn</span>
+            <h3>Bài Học 02 &amp; Sổ Tay Thực Hành Google Antigravity</h3>
+            <p>Hai tài liệu cốt lõi giúp học viên chuyển từ “Chat với AI” sang “Giao việc cho AI thực thi tận gốc”.</p>
+          </div>
+
+          <div class="library-tabs" role="tablist" aria-label="Chọn tài liệu học tập">
+            <button
+              class="tab-btn active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-bai-hoc-02"
+              id="tab-bai-hoc-02"
+              data-tab="bai-hoc-02"
+            >
+              Bài Học 02 · Nghệ Thuật Giao Việc Cho AI
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-so-tay-02"
+              id="tab-so-tay-02"
+              data-tab="so-tay-02"
+            >
+              Sổ Tay Thực Hành 02 · Dọn Ổ C &amp; Bảo Mật
+            </button>
+          </div>
+
+          <!-- TAB 1: BÀI HỌC 02 -->
+          <div class="tab-panel active" id="panel-bai-hoc-02" role="tabpanel" aria-labelledby="tab-bai-hoc-02">
+            <div class="doc-banner">
+              <span class="doc-meta">BÀI HỌC 02 • CHUYỂN ĐỔI VAI TRÒ LÃNH ĐẠO AI (NGÀY 04/11)</span>
+              <h4>Nghệ Thuật Giao Việc Cho AI &amp; Làm Chủ Google Antigravity</h4>
+              <p>Chấm dứt cảnh AI chỉ “nói chuyện phiếm” và hướng dẫn lòng vòng — Chuyển sang giao việc thực thi tự động tận gốc trên máy tính.</p>
+            </div>
+
+            <div class="doc-block">
+              <h5>1. Sự Khác Biệt Giữa “Chat Với AI” Và “Giao Việc Cho AI”</h5>
+              <p>
+                <strong>Bản chất của từ “Chat”:</strong> Trong tiếng Anh, <em>Chat</em> nghĩa là trò chuyện phiếm. Các công cụ chat thông thường chỉ phản hồi bằng văn bản và liên tục hướng dẫn bạn: <em>“Bước 1 bạn hãy bấm vào đây, Bước 2 bạn hãy gõ lệnh kia...”</em>. Người dùng không rành kỹ thuật làm theo rất dễ sai sót và mệt mỏi.
+              </p>
+              <p>
+                <strong>Sức mạnh của Google Antigravity:</strong> Khác với công cụ chat chỉ đứng ngoài chỉ tay, Google Antigravity là một <strong>tác nhân thực thi (AI Agent)</strong> có khả năng truy cập trực tiếp vào cấu trúc thư mục trên máy tính của bạn, tự động quét file, viết mã, sửa lỗi, dọn dẹp ổ đĩa và đóng gói hoàn chỉnh sản phẩm trong khi bạn đi nghỉ ngơi.
+              </p>
+
+              <div class="table-wrap">
+                <table class="theory-table">
+                  <thead>
+                    <tr>
+                      <th>Tiêu Chí So Sánh</th>
+                      <th>Công Cụ Chat Thông Thường</th>
+                      <th>Google Antigravity (Tác Nhân Thực Thi)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Cách thức hoạt động</strong></td>
+                      <td>Chỉ trả lời bằng chữ, hướng dẫn để bạn tự làm thủ công.</td>
+                      <td>Trực tiếp thao tác trên thư mục máy tính, tự chạy và tự sửa lỗi.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Tốc độ &amp; Chiều sâu</strong></td>
+                      <td>Phản hồi nhanh bề mặt, dễ bị quên ngữ cảnh dài.</td>
+                      <td>Xử lý sâu, có thể chạy ngầm nhiều giờ để hoàn thiện dự án lớn.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Ví dụ dọn dẹp ổ C</strong></td>
+                      <td>Liệt kê 10 bước vào Control Panel để bạn tự tìm và xóa.</td>
+                      <td>Tự quét toàn bộ ổ C, phân loại file rác/file trùng, chuyển dữ liệu sang ổ D và giải phóng hàng chục GB.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="doc-block">
+              <h5>2. Quy Trình 3 Bước Huấn Luyện AI: Học Việc → Làm Việc → Giao Việc</h5>
+              <p class="block-intro">
+                Nhiều người mắc sai lầm khi ném thẳng một yêu cầu chung chung cho AI rồi than phiền AI làm không đúng ý. Hãy đối xử với AI như tuyển dụng một nhân sự mới theo đúng 3 giai đoạn:
+              </p>
+              <div class="steps-3">
+                <div class="step-card">
+                  <span class="step-pill">Bước 1 — HỌC VIỆC (Nạp bối cảnh &amp; Cấu hình)</span>
+                  <p>
+                    Trò chuyện với Gemini ở chế độ nhanh (Flash) để AI hiểu rõ cấu hình máy tính của bạn (Windows gì, ổ C/ổ D dung lượng bao nhiêu) và mục tiêu công việc bạn muốn đạt được.
+                  </p>
+                </div>
+                <div class="step-card">
+                  <span class="step-pill">Bước 2 — LÀM VIỆC (Chốt Siêu Câu Lệnh)</span>
+                  <p>
+                    Yêu cầu Gemini đúc kết cuộc trò chuyện thành một <strong>“Siêu câu lệnh” (Super Prompt)</strong> chuẩn ngôn ngữ kỹ thuật để hai con AI giao tiếp với nhau chính xác tuyệt đối.
+                  </p>
+                </div>
+                <div class="step-card">
+                  <span class="step-pill">Bước 3 — GIAO VIỆC (Thả vào Antigravity thực thi)</span>
+                  <p>
+                    Dán Siêu câu lệnh đó vào Google Antigravity, cấp quyền thư mục và giao việc dứt khoát: <em>“Hãy tự làm từ A đến Z cho đến khi ra kết quả hoàn chỉnh, không hỏi lại rườm rà”</em>.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="doc-block">
+              <h5>3. Tư Duy Học Tập Trong Kỷ Nguyên AI: Thông Minh vs. Thông Thái</h5>
+              <ul class="wisdom-list">
+                <li>
+                  <strong>AI thông minh, con người thông thái:</strong> AI có thể tính toán và xử lý dữ liệu nhanh gấp triệu lần con người (<em>Thông minh</em>), nhưng con người có trải nghiệm sống, sự điềm tĩnh và khả năng định hướng mục đích (<em>Thông thái</em>).
+                </li>
+                <li>
+                  <strong>Đừng sợ thử thách kỹ thuật:</strong> Việc đối mặt với một công cụ mới chính là bài tập thể dục tuyệt vời giúp não bộ luôn minh mẫn, tươi trẻ và tràn đầy sinh khí bất kể tuổi tác.
+                </li>
+                <li>
+                  <strong>Nguyên tắc “Không chuẩn bị dàn tên lửa để đi mua rau”:</strong> Với việc nhỏ, dùng câu lệnh ngắn gọn; với dự án lớn, hãy xây dựng nền tảng <em>Skill (Kỹ năng)</em> thật chắc rồi mới giao việc.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- TAB 2: SỔ TAY THỰC HÀNH 02 -->
+          <div class="tab-panel" id="panel-so-tay-02" role="tabpanel" aria-labelledby="tab-so-tay-02" hidden>
+            <div class="doc-banner">
+              <span class="doc-meta">SỔ TAY THỰC HÀNH 02 • THỰC CHIẾN TRÊN MÁY TÍNH</span>
+              <h4>Quy Trình Giao Việc Cho Antigravity &amp; Dọn Dẹp Ổ C Tự Động</h4>
+              <p>Áp dụng ngay để giải phóng hàng chục GB dung lượng ổ C và tự động hóa công việc trên Windows.</p>
+            </div>
+
+            <div class="doc-block">
+              <h5>Quy Trình 4 Bước Phối Hợp Gemini &amp; Google Antigravity</h5>
+              <ol class="steps-4">
+                <li>
+                  <strong>Bước 1 — Khai báo cấu hình &amp; Nhu cầu với Gemini:</strong> Mở Gemini trên trình duyệt, chia sẻ rõ tình trạng máy tính của bạn (ví dụ: <em>“Tôi dùng Windows 11, ổ C đang báo đỏ chỉ còn 4GB trống, ổ D còn trống 200GB”</em>).
+                </li>
+                <li>
+                  <strong>Bước 2 — Yêu cầu xuất Siêu Câu Lệnh:</strong> Bảo Gemini: <em>“Hãy đóng gói toàn bộ yêu cầu này thành một câu lệnh chuẩn kỹ thuật để tôi giao cho Google Antigravity tự động thực hiện trên máy tính của tôi”</em>.
+                </li>
+                <li>
+                  <strong>Bước 3 — Mở Google Antigravity &amp; Chọn Thư Mục:</strong> Mở ứng dụng Google Antigravity, trỏ tới thư mục hoặc ổ đĩa cần xử lý.
+                </li>
+                <li>
+                  <strong>Bước 4 — Dán lệnh &amp; Nhận kết quả:</strong> Dán câu lệnh vào, nhấn chạy và kiểm tra báo cáo kết quả sau khi hoàn tất.
+                </li>
+              </ol>
+            </div>
+
+            <div class="doc-block">
+              <h5>Bộ Câu Lệnh Mẫu Giao Việc Thực Chiến (Copy &amp; Sử Dụng Ngay)</h5>
+
+              <div class="prompt-card">
+                <div class="prompt-head">
+                  <span>1. Câu Lệnh Dọn Dẹp Ổ C &amp; Chuyển Dữ Liệu Sang Ổ D An Toàn</span>
+                  <button class="copy-btn" type="button" data-copy-target="prompt-clean-c">Sao chép câu lệnh</button>
+                </div>
+                <p id="prompt-clean-c" class="prompt-text">
+                  Hãy đóng vai Kỹ sư Tối ưu Hệ thống Windows chuyên nghiệp. Hãy quét toàn bộ ổ đĩa C của tôi để tìm các tệp tin tạm (Temp, Cache), tệp cài đặt thừa, thư mục tải về (Downloads) và các tệp video/tài liệu dung lượng lớn không thuộc hệ điều hành. Tuyệt đối không xóa dữ liệu quan trọng hoặc file hệ thống Windows. Hãy tự động di chuyển toàn bộ dữ liệu cá nhân/video/tài liệu nặng sang một thư mục mới đặt tên là 'Du_Lieu_Tu_O_C' trên ổ D, dọn sạch các file rác an toàn và báo cáo cho tôi biết đã giải phóng được bao nhiêu GB dung lượng.
+                </p>
+              </div>
+
+              <div class="prompt-card">
+                <div class="prompt-head">
+                  <span>2. Câu Lệnh Kiểm Tra Bảo Mật &amp; Tiến Trình Chạy Ngầm</span>
+                  <button class="copy-btn" type="button" data-copy-target="prompt-sec">Sao chép câu lệnh</button>
+                </div>
+                <p id="prompt-sec" class="prompt-text">
+                  Hãy kiểm tra toàn bộ các tiến trình đang chạy ngầm và các tệp tin lạ trong máy tính của tôi để phát hiện xem có phần mềm gián điệp, mã độc hay ứng dụng nào đang chiếm dụng RAM/CPU bất thường không. Hãy liệt kê danh sách chi tiết bằng tiếng Việt dễ hiểu, khoanh vùng các tệp nghi ngờ vào một thư mục cách ly và đề xuất phương án xử lý an toàn nhất cho tôi phê duyệt.
+                </p>
+              </div>
+            </div>
+
+            <div class="doc-block">
+              <div class="tracker-header">
+                <h5>Nhật Ký Theo Dõi Kết Quả Thực Hành Của Chị</h5>
+                <span class="save-badge" id="tracker-status">Tự động lưu trên máy của chị</span>
+              </div>
+              <div class="table-wrap">
+                <table class="theory-table tracker-table">
+                  <thead>
+                    <tr>
+                      <th>Nhiệm Vụ Thực Hành</th>
+                      <th>Trước Khi Chạy</th>
+                      <th>Sau Khi Antigravity Xử Lý</th>
+                      <th>Ghi Chú Kinh Nghiệm</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Dọn dẹp &amp; giải phóng ổ C</strong></td>
+                      <td><input type="text" class="tracker-input" data-key="r1-before" value="Trống: ....... GB" aria-label="Dọn dẹp ổ C trước khi chạy" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r1-after" value="Trống: ....... GB (+..... GB)" aria-label="Dọn dẹp ổ C sau khi xử lý" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r1-note" placeholder="Ghi chú của chị Lê Luyên..." aria-label="Ghi chú dọn dẹp ổ C" /></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Sắp xếp thư mục làm việc</strong></td>
+                      <td><input type="text" class="tracker-input" data-key="r2-before" value="Lộn xộn nhiều file" aria-label="Sắp xếp thư mục trước khi chạy" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r2-after" value="Đã gom vào thư mục chuẩn" aria-label="Sắp xếp thư mục sau khi xử lý" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r2-note" placeholder="Ghi chú của chị Lê Luyên..." aria-label="Ghi chú sắp xếp thư mục" /></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Đóng gói 1 Skill tái sử dụng</strong></td>
+                      <td><input type="text" class="tracker-input" data-key="r3-before" value="Chưa có" aria-label="Đóng gói Skill trước khi chạy" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r3-after" value="Đã lưu thành công" aria-label="Đóng gói Skill sau khi xử lý" /></td>
+                      <td><input type="text" class="tracker-input" data-key="r3-note" placeholder="Ghi chú của chị Lê Luyên..." aria-label="Ghi chú đóng gói Skill" /></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG LỘC 4 — DẤU ẤN ĐỜI THƯỜNG & KHOẢNH KHẮC ĐÁNG NHỚ
+    ================================================================ -->
+    <section id="loc-4" class="loc-section loc-memories" data-loc="4">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="loc-tag">Trang Lộc 04 · Nhật Ký Ký Ức Facebook</span>
+          <h2>Dấu Ấn Đời Thường &amp; Khoảnh Khắc Đáng Nhớ</h2>
+          <p class="section-lead">
+            6 bài chia sẻ giàu cảm xúc được lưu giữ nguyên vẹn từ trang Facebook của Thầy Tuấn — những trang nhật ký về kỷ luật, sự kiên trì và tình thương.
+          </p>
+        </header>
+
+        <blockquote class="featured-wisdom reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>
+            Công việc đổi thay, công nghệ hôm nay rồi sẽ nhường chỗ cho công nghệ mới. Cuối cùng mọi thứ rồi sẽ đi qua, chỉ còn tình thương và sự tử tế ở lại mãi mà thôi.
+          </p>
+          <footer>— Tâm niệm sâu sắc của Thầy Tuấn Tử Tế Từ Tâm</footer>
+        </blockquote>
+
+        <div class="memories-grid">
+          <!-- Post 1 -->
+          <article class="memory-card reveal" data-post-index="0">
+            <div class="memory-thumb">
+              <img src="assets/images/post-01-bien-sang.jpg" alt="Thầy Tuấn bên bờ biển Nha Trang lúc 5h sáng ngày 31/8" loading="lazy" />
+              <span class="memory-date">31 Tháng 8</span>
+            </div>
+            <div class="memory-content">
+              <h4>Kỷ Luật Lúc 5 Giờ Sáng Ngày Lễ</h4>
+              <p>
+                “Con người tôi hôm nay là tổng của tất cả những buổi sáng tôi đã chọn kỷ luật thay vì cảm xúc. Chính những buổi sáng không ai nhìn thấy mới là buổi sáng quyết định bạn là ai.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="0">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="memory-card reveal" data-post-index="1">
+            <div class="memory-thumb">
+              <img src="assets/images/post-02-marathon-dem.jpg" alt="Thầy Tuấn chạy giải Marathon đêm" loading="lazy" />
+              <span class="memory-date">23 Tháng 8</span>
+            </div>
+            <div class="memory-content">
+              <h4>Ngày Thứ 28 Mới Có 1 Triệu, Ngày 31 Là 5 Triệu</h4>
+              <p>
+                “Nếu ai đang học mà thấy nản, thấy chưa ra kết quả gì: mình không đang giậm chân đâu, mình đang ở ngày thứ 20. Phần lớn nhất nằm ở mấy ngày cuối chỉ ai ở lại mới thấy.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="1">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="memory-card reveal" data-post-index="2">
+            <div class="memory-thumb">
+              <img src="assets/images/post-03-tham-co.jpg" alt="Thầy Tuấn ngồi thư thái trên thảm cỏ xanh" loading="lazy" />
+              <span class="memory-date">20 Tháng 8</span>
+            </div>
+            <div class="memory-content">
+              <h4>Bí Mật Ở Cây Số 32 &amp; Số Lần Quay Lại</h4>
+              <p>
+                “Mình chưa thất bại, mình đang nghỉ giữa hiệp ấy mà. Khác nhau giữa người thành công nằm ở chỗ: số lần quay lại nhiều hơn số lần bỏ đi — nhiều hơn đúng một lần thôi.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="2">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="memory-card reveal" data-post-index="3">
+            <div class="memory-thumb">
+              <img src="assets/images/post-04-hon-rua.jpg" alt="Thầy Tuấn bơi vượt biển ra Đảo Hòn Rùa" loading="lazy" />
+              <span class="memory-date">08 Tháng 8</span>
+            </div>
+            <div class="memory-content">
+              <h4>Lần Đầu Bơi Ra Đảo Hòn Rùa</h4>
+              <p>
+                “Nước biển nhiều hơn nước ngọt gấp bao nhiêu lần, nhưng cứu được cơn khát lại chỉ có một chai nước lọc nhỏ xíu. Khoảng cách xa nhất là từ lúc nghĩ tới lúc thật sự nhảy xuống nước.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="3">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="memory-card reveal" data-post-index="4">
+            <div class="memory-thumb">
+              <img src="assets/images/post-05-ban-cong-dem.jpg" alt="Thầy Tuấn bên bờ biển về đêm" loading="lazy" />
+              <span class="memory-date">03 Tháng 8</span>
+            </div>
+            <div class="memory-content">
+              <h4>Gỡ Bỏ Chiếc Mặt Nạ “Anh Bận Lắm”</h4>
+              <p>
+                “Những người biết rõ điều gì quan trọng với đời họ, họ luôn có thời gian — không phải vì họ có nhiều thời gian hơn ai, mà vì họ dám cắt bỏ những thứ không phải cuộc đời mình.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="4">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="memory-card reveal" data-post-index="5">
+            <div class="memory-thumb">
+              <img src="assets/images/post-06-thanh-co-quang-tri.jpg" alt="Thầy Tuấn cùng đoàn học viên tri ân tại Thành cổ Quảng Trị" loading="lazy" />
+              <span class="memory-date">26 Tháng 7</span>
+            </div>
+            <div class="memory-content">
+              <h4>Thành Cổ Quảng Trị &amp; Cách Tri Ân Đẹp Nhất</h4>
+              <p>
+                “Cách tri ân đẹp nhất không phải một nén hương — mà là sống tử tế, sống có ích, sống trọn vẹn từng ngày để những người đã khuất tự hào vì đã hy sinh cho chúng ta.”
+              </p>
+              <button class="read-post-btn" type="button" data-post-index="5">Đọc trọn vẹn chia sẻ →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG LỘC 5 — GÓC THANH TẨY TÂM TRÍ & CỘNG HƯỞNG YÊU THƯƠNG
+    ================================================================ -->
+    <section id="loc-5" class="loc-section loc-sanctuary" data-loc="5">
+      <div class="container sanctuary-inner">
+        <header class="section-header light reveal">
+          <span class="loc-tag">Trang Lộc 05 · Góc Tĩnh Lặng Ho'oponopono</span>
+          <h2>Thanh Tẩy Tâm Trí &amp; Cộng Hưởng Yêu Thương</h2>
+          <p class="section-lead">
+            Hãy hít một hơi thật sâu, chạm vào từng lời thanh tẩy hoặc chạm vào trái tim ở giữa để gửi năng lượng bình an đến Thầy và cộng đồng Kiến Tạo Cuộc Sống AI.
+          </p>
+        </header>
+
+        <div class="hooponopono-stage reveal">
+          <div class="mantra-row top">
+            <button class="mantra-pill" type="button" data-mantra="Tôi xin lỗi — Buông bỏ mọi vướng mắc, áp lực và nỗi sợ công nghệ.">
+              1. Tôi xin lỗi
+            </button>
+            <button class="mantra-pill" type="button" data-mantra="Hãy tha thứ cho tôi — Bao dung với chính mình ở những ngày còn chập chững.">
+              2. Hãy tha thứ cho tôi
+            </button>
+          </div>
+
+          <div class="heart-orb-wrap">
+            <div class="ripple-ring r1" aria-hidden="true"></div>
+            <div class="ripple-ring r2" aria-hidden="true"></div>
+            <div class="ripple-ring r3" aria-hidden="true"></div>
+            <button id="heart-orb" class="heart-orb" type="button" aria-label="Chạm vào trái tim để lan tỏa ánh sáng yêu thương">
+              <svg viewBox="0 0 24 24" width="54" height="54" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+              <span class="heart-caption">Chạm để cộng hưởng</span>
+            </button>
+          </div>
+
+          <div class="mantra-row bottom">
+            <button class="mantra-pill" type="button" data-mantra="Cảm ơn bạn — Biết ơn Thầy Tuấn, biết ơn trí tuệ AI và mỗi ngày được học hỏi.">
+              3. Cảm ơn bạn
+            </button>
+            <button class="mantra-pill" type="button" data-mantra="Tôi yêu bạn — Gửi trọn tình thương thuần khiết đến cộng đồng Kiến Tạo Cuộc Sống AI.">
+              4. Tôi yêu bạn
+            </button>
+          </div>
+
+          <div class="resonance-readout" aria-live="polite">
+            <p id="resonance-message">
+              “Khi tâm an tĩnh, trí tuệ tự khắc sáng soi — mọi bước đi đều trở nên nhẹ nhàng và tử tế.”
+            </p>
+            <span class="resonance-counter">
+              Nhịp sáng bình an đã lan tỏa: <strong id="resonance-count">108</strong> nhịp
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TRANG LỘC 6 — LỜI BIẾT ƠN SÂU SẮC & KẾT NỐI
+    ================================================================ -->
+    <section id="loc-6" class="loc-section loc-gratitude" data-loc="6">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="loc-tag">Trang Lộc 06 · Hồi Đáp Từ Trái Tim</span>
+          <h2>Lời Biết Ơn Sâu Sắc Gửi Thầy Tuấn</h2>
+        </header>
+
+        <article class="letter-paper reveal">
+          <div class="letter-ornament" aria-hidden="true">❖</div>
+          <p class="letter-salutation">Kính gửi Thầy Tuấn Tử Tế Từ Tâm,</p>
+
+          <p>
+            Giữa dòng chảy hối hả của kỷ nguyên trí tuệ nhân tạo, điều quý giá nhất mà học viên chúng em nhận được từ Thầy không chỉ là những câu lệnh kỹ thuật hay cách điều phối Google Antigravity làm việc thay mình — mà là một <strong>điểm tựa bình an cho Thân – Tâm – Trí</strong>.
+          </p>
+
+          <p>
+            Cảm ơn Thầy đã kiên nhẫn cầm tay chỉ việc bằng sự ân cần, giúp chúng em gỡ bỏ nỗi ngại ngùng về tuổi tác và rào cản công nghệ. Từ một người từng e dè trước màn hình máy tính, nay mỗi học viên đều có thể tự tin đóng vai người <em>Tổng chỉ huy</em>, biết cách học việc – làm việc – giao việc cho AI một cách đĩnh đạc và thong dong.
+          </p>
+
+          <p>
+            Hơn tất cả, tấm gương kỷ luật 5 giờ sáng bên biển, tinh thần không bỏ cuộc ở cây số 32, trục lẽ sống Ikigai và triết lý <em>“Cư trần lạc đạo”</em> của Thầy đã nhắc chúng em rằng: công nghệ rồi sẽ tiếp tục đổi thay, nhưng sự tử tế, lòng biết ơn và tình người ấm áp trong cộng đồng <strong>Kiến Tạo Cuộc Sống AI</strong> sẽ còn ở lại mãi.
+          </p>
+
+          <p>
+            Kính chúc Thầy cùng gia đình luôn dồi dào sức khỏe, thân tâm an lạc, giữ mãi ngọn lửa nhiệt huyết để tiếp tục dìu dắt thật nhiều thế hệ học viên sống tử tế, trí tuệ và hạnh phúc hơn mỗi ngày.
+          </p>
+
+          <div class="letter-signature">
+            <span>Kính tặng từ trái tim biết ơn</span>
+            <strong>Lê Luyên</strong>
+            <small>Học viên cộng đồng Kiến Tạo Cuộc Sống AI</small>
+          </div>
+        </article>
+
+        <div class="connect-actions reveal">
+          <a
+            href="https://www.facebook.com/TuanGTO"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-jade"
+          >
+            Kết Nối Lại Trang Facebook Của Thầy
+          </a>
+          <a
+            href="https://www.facebook.com/photo/?fbid=4600335573353068&set=a.114865655233438"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-dark"
+          >
+            Xem Ảnh Chân Dung Khởi Nguồn
+          </a>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <p>Quà tặng tri ân 6 Trang Lộc · Thầy Tuấn Tử Tế Từ Tâm · Thực hiện bởi học viên Lê Luyên</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Modal đọc trọn vẹn bài viết Facebook -->
+  <div id="post-modal" class="post-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Đóng bài viết" data-close-modal>✕</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span id="modal-date" class="modal-date"></span>
+        <h3 id="modal-title"></h3>
+        <div id="modal-text" class="modal-text"></div>
+        <a id="modal-fb-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-jade btn-sm">
+          Mở bài viết trên Facebook →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
